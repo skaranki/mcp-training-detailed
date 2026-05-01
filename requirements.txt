@@ -1,0 +1,13 @@
+# All dependencies for MCP Training Course
+# Install with: pip install -r requirements.txt
+
+# --- Module 2: API Development ---
+flask>=3.0.0
+requests>=2.31.0
+
+# --- Module 4: MCP Server Development ---
+fastmcp>=2.12.4
+
+# --- Module 4, Example 4: PDF + ChromaDB ---
+chromadb>=0.4.0
+PyPDF2>=3.0.0

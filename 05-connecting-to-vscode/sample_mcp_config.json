@@ -1,0 +1,20 @@
+{
+    "servers": {
+        "hello-mcp": {
+            "url": "http://localhost:8001/mcp",
+            "type": "http"
+        },
+        "calculator": {
+            "url": "http://localhost:8002/mcp",
+            "type": "http"
+        },
+        "todo-manager": {
+            "url": "http://localhost:8003/mcp",
+            "type": "http"
+        },
+        "pdf-search": {
+            "url": "http://localhost:8004/mcp",
+            "type": "http"
+        }
+    }
+}
